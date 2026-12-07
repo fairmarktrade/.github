@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="fm-primary-title fm-primary-desc">
+  <title id="fm-primary-title">FairMark Primary Logo Mark</title>
+  <desc id="fm-primary-desc">Carbon Monolith geometric F monogram with 45-degree chamfered arms in pure black and an Acid Volt equilibrium dot.</desc>
+  <path fill="#000000" d="M52 34H204L180 76H98V112H174L152 152H98V222H52V34Z"/>
+  <circle cx="178" cy="196" r="26" fill="#D4FF00" stroke="#000000" stroke-width="4"/>
+</svg>
